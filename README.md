@@ -32,29 +32,43 @@ The platform also introduces **TasteBot**, an AI-powered food assistant that hel
 
 ## 📸 Application Screenshots
 
-The following screenshots demonstrate the main interfaces and functionality of TasteMatch.
+The following screenshots show the main screens of TasteMatch.
 
-### Main Dashboard
-![Dashboard](C:\Users\NETHMI\Desktop\tastematch-v4-blue\screenshots\01-dashboard.png.png)
+### Welcome & Profile Setup
+Create a profile, choose how you eat (anything, vegetarian or vegan) and set a daily calorie goal.
 
+![Welcome and profile setup](docs/screenshots/01-welcome.png)
+
+### Daily Calorie Calculator
+Not sure what your goal should be? Enter your age, height, current and target weight and activity level to get a suggested daily calorie target.
+
+![Daily calorie calculator](docs/screenshots/02-calorie-calculator.png)
 
 ### Personalized Food Recommendations
-![Food Recommendations](C:\Users\NETHMI\Desktop\tastematch-v4-blue\screenshots)
+Meals ranked for your taste and diet, each with calories, a protein / carbs / fat breakdown, and a one-click **Log meal** button.
 
-## BMI Calculat5ions
-![BMI](C:\Users\NETHMI\Desktop\tastematch-v4-blue\screenshots\02-BMI calculations.png)
-
-### Nutrition Analytics
-![Nutrition Analytics](docs/screenshots/03-analytics.png)
+![Personalized food recommendations](docs/screenshots/03-recommendations.png)
 
 ### Food Diary & Meal Tracking
-![Food Diary](docs/screenshots/04-food-diary.png)
+Search dishes, your own foods and common ingredients, log them by grams or servings, and see today's calories and macros.
+
+![Food diary and meal tracking](docs/screenshots/04-food-diary.png)
+
+### My Foods — Custom Food Management
+Add any food you eat with its serving weight and nutrition values (per serving or per 100 g).
+
+![Custom food management](docs/screenshots/05-my-foods.png)
+
+### Nutrition Analytics
+Track your seven-day calorie trend, average protein, days logged and favourite cuisines.
+
+![Nutrition analytics](docs/screenshots/06-analytics.png)
 
 ### TasteBot — AI Food Assistant
-![TasteBot AI Assistant](docs/screenshots/05-tastebot.png)
+Chat to get recommendations, log meals, look up calories, and save your own foods.
 
-### My Food
-![My Food](docs/screenshots/05-tastebot.png)
+![TasteBot AI assistant](docs/screenshots/07-tastebot.png)
+
 ---
 
 ## ✨ Features
@@ -74,6 +88,7 @@ The following screenshots demonstrate the main interfaces and functionality of T
 - Log meals using grams or servings.
 - Preview nutritional values before logging meals.
 - Delete incorrect meal entries.
+- Estimate a daily calorie goal with the built-in calorie calculator.
 
 ### 🤖 TasteBot — AI Food Assistant
 - Conversational food and nutrition assistant.
@@ -246,6 +261,16 @@ TasteMatch/
 │   ├── package.json
 │   ├── package-lock.json
 │   └── vite.config.js
+│
+├── docs/
+│   └── screenshots/
+│       ├── 01-welcome.png
+│       ├── 02-calorie-calculator.png
+│       ├── 03-recommendations.png
+│       ├── 04-food-diary.png
+│       ├── 05-my-foods.png
+│       ├── 06-analytics.png
+│       └── 07-tastebot.png
 │
 ├── .gitignore
 ├── LICENSE
