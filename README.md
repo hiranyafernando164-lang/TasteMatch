@@ -35,14 +35,14 @@ The platform also introduces **TasteBot**, an AI-powered food assistant that hel
 The following screenshots demonstrate the main interfaces and functionality of TasteMatch.
 
 ### Main Dashboard
-![Dashboard]("C:\Users\NETHMI\Desktop\tastematch-v4-blue\screenshots\01-dashboard.png.png")
+![Dashboard](C:\Users\NETHMI\Desktop\tastematch-v4-blue\screenshots\01-dashboard.png.png)
 
 
 ### Personalized Food Recommendations
-![Food Recommendations](docs/screenshots/03-recommendations.png)
+![Food Recommendations](C:\Users\NETHMI\Desktop\tastematch-v4-blue\screenshots)
 
 ## BMI Calculat5ions
-![BMI](docs/screenshots/02-BMI calculation.png)
+![BMI](C:\Users\NETHMI\Desktop\tastematch-v4-blue\screenshots\02-BMI calculations.png)
 
 ### Nutrition Analytics
 ![Nutrition Analytics](docs/screenshots/03-analytics.png)
@@ -53,6 +53,8 @@ The following screenshots demonstrate the main interfaces and functionality of T
 ### TasteBot — AI Food Assistant
 ![TasteBot AI Assistant](docs/screenshots/05-tastebot.png)
 
+### My Food
+![My Food](docs/screenshots/05-tastebot.png)
 ---
 
 ## ✨ Features
