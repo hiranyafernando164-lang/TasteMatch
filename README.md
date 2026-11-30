@@ -36,8 +36,7 @@ The following screenshots show the main screens of TasteMatch.
 
 ### Welcome & Profile Setup
 Create a profile, choose how you eat (anything, vegetarian or vegan) and set a daily calorie goal.
-
-![Welcome and profile setup](docs/screenshots/01_dashboard.png)
+![Welcome and profile setup](./screenshots/01_dashboard.png)
 
 ### Daily Calorie Calculator
 Not sure what your goal should be? Enter your age, height, current and target weight and activity level to get a suggested daily calorie target.
