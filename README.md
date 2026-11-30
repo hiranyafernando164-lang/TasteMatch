@@ -57,12 +57,13 @@ Add any food you eat with its serving weight and nutrition values (per serving o
 
 ### Nutrition Analytics
 Track your seven-day calorie trend, average protein, days logged and favourite cuisines.
-![Nutrition analytics](screenshots/06_analytics.png)
+![Nutrition analytics]
+(screenshot/06_analytics)
 
 ### TasteBot — AI Food Assistant
 Chat to get recommendations, log meals, look up calories, and save your own foods.
-![TasteBot AI assistant](screenshots/TasteBot_AI_Assistant.png)
-
+![TasteBot AI assistant]
+(screenshots/TasteBot_AI_Assistant.png)
 
 ## ✨ Features
 
