@@ -36,38 +36,41 @@ The following screenshots show the main screens of TasteMatch.
 
 ### Welcome & Profile Setup
 Create a profile, choose how you eat (anything, vegetarian or vegan) and set a daily calorie goal.
+<<<<<<< HEAD
 ![Welcome and profile setup](./screenshots/01_dashboard.png)
+=======
+
+![Welcome and profile setup](docs/screenshots/01_dashboard.png)
+>>>>>>> 82e0147 (Update README documentation)
 
 ### Daily Calorie Calculator
 Not sure what your goal should be? Enter your age, height, current and target weight and activity level to get a suggested daily calorie target.
-
-![Daily calorie calculator](docs/screenshots/02-calorie-calculator.png)
+![Daily calorie calculator](docs/screenshots/02_BMI_cal.png)
 
 ### Personalized Food Recommendations
 Meals ranked for your taste and diet, each with calories, a protein / carbs / fat breakdown, and a one-click **Log meal** button.
 
-![Personalized food recommendations](docs/screenshots/03-recommendations.png)
+![Personalized food recommendations](docs/screenshots/03_Food_Recommendation.png)
 
 ### Food Diary & Meal Tracking
 Search dishes, your own foods and common ingredients, log them by grams or servings, and see today's calories and macros.
 
-![Food diary and meal tracking](docs/screenshots/04-food-diary.png)
+![Food diary and meal tracking](docs/screenshots/Food_Diary.png)
 
 ### My Foods — Custom Food Management
 Add any food you eat with its serving weight and nutrition values (per serving or per 100 g).
 
-![Custom food management](docs/screenshots/05-my-foods.png)
+![Custom food management](docs/screenshots/My_Food.png)
 
 ### Nutrition Analytics
 Track your seven-day calorie trend, average protein, days logged and favourite cuisines.
 
-![Nutrition analytics](docs/screenshots/06-analytics.png)
+![Nutrition analytics](docs/screenshots/06_analytics.png)
 
 ### TasteBot — AI Food Assistant
 Chat to get recommendations, log meals, look up calories, and save your own foods.
 
-![TasteBot AI assistant](docs/screenshots/07-tastebot.png)
-
+![TasteBot AI assistant](docs/screenshots/TasteBot_AI_Assistant.png)
 ---
 
 ## ✨ Features
