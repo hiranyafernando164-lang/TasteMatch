@@ -61,7 +61,7 @@ Track your seven-day calorie trend, average protein, days logged and favourite c
 
 ### TasteBot — AI Food Assistant
 Chat to get recommendations, log meals, look up calories, and save your own foods.
-![TasteBot AI assistant](docs/screenshots/TasteBot_AI_Assistant.png)
+![TasteBot AI assistant](screenshots/TasteBot_AI_Assistant.png)
 
 
 ## ✨ Features
